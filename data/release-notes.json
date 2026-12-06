@@ -1,5 +1,13 @@
 [
   {
+    "version": "3.18.0",
+    "date": "2026-12-06",
+    "title": "Dependency updates (#15)",
+    "changes": [
+      "Routine dependency updates: cross-spawn@7.1.2."
+    ]
+  },
+  {
     "version": "3.17.0",
     "date": "2026-11-04",
     "title": "Dependency updates (#14)",

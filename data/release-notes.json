@@ -1,5 +1,13 @@
 [
   {
+    "version": "3.21.0",
+    "date": "2026-12-09",
+    "title": "Group Dependabot security updates",
+    "changes": [
+      "Dependabot security updates are now grouped so they can merge on their own."
+    ]
+  },
+  {
     "version": "3.20.0",
     "date": "2026-12-10",
     "title": "Housekeeping",

@@ -1,7 +1,16 @@
 [
   {
+    "version": "3.20.0",
+    "date": "2026-12-10",
+    "title": "Housekeeping",
+    "housekeeping": true,
+    "changes": [
+      "Internal changes only — nothing you can see."
+    ]
+  },
+  {
     "version": "3.19.0",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "title": "chore(deps): bump ws from 8.21.3 to 8.23.1 (#19)",
     "changes": [
       "chore(deps): bump ws from 8.21.3 to 8.23.1 (#19)",

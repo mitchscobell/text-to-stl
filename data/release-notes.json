@@ -1,7 +1,15 @@
 [
   {
-    "version": "3.21.0",
+    "version": "3.22.0",
     "date": "2026-12-09",
+    "title": "chore(deps): bump websocket-driver and webpack-dev-server (#16)",
+    "changes": [
+      "chore(deps): bump websocket-driver and webpack-dev-server (#16)"
+    ]
+  },
+  {
+    "version": "3.21.0",
+    "date": "2026-12-10",
     "title": "Group Dependabot security updates",
     "changes": [
       "Dependabot security updates are now grouped so they can merge on their own."

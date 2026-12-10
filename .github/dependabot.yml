@@ -9,6 +9,18 @@ updates:
       time: "09:00"
       timezone: "America/Chicago"
     open-pull-requests-limit: 10
+    groups:
+      # A group with no applies-to covers version updates only, so security
+      # fixes opened one pull request each, without the update-type metadata
+      # the auto-merge script reads, and they sat open.
+      npm-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
+      npm-all:
+        applies-to: version-updates
+        patterns:
+          - "*"
     ignore:
       # Don't auto-bump major versions — those need manual review
       - dependency-name: "*"
@@ -21,6 +33,18 @@ updates:
       day: "monday"
       time: "09:00"
       timezone: "America/Chicago"
+    groups:
+      # A group with no applies-to covers version updates only, so security
+      # fixes opened one pull request each, without the update-type metadata
+      # the auto-merge script reads, and they sat open.
+      docker-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
+      docker-all:
+        applies-to: version-updates
+        patterns:
+          - "*"
 
   - package-ecosystem: "github-actions"
     directory: "/"
@@ -29,3 +53,15 @@ updates:
       day: "monday"
       time: "09:00"
       timezone: "America/Chicago"
+    groups:
+      # A group with no applies-to covers version updates only, so security
+      # fixes opened one pull request each, without the update-type metadata
+      # the auto-merge script reads, and they sat open.
+      actions-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
+      actions-all:
+        applies-to: version-updates
+        patterns:
+          - "*"

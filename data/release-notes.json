@@ -1,5 +1,15 @@
 [
   {
+    "version": "3.19.0",
+    "date": "2026-12-09",
+    "title": "chore(deps): bump ws from 8.21.3 to 8.23.1 (#19)",
+    "changes": [
+      "chore(deps): bump ws from 8.21.3 to 8.23.1 (#19)",
+      "chore(deps): bump terser from 5.51.2 to 5.51.4 (#18)",
+      "chore(deps-dev): bump webpack-dev-middleware from 7.4.5 to 7.4.6 (#17)"
+    ]
+  },
+  {
     "version": "3.18.0",
     "date": "2026-12-06",
     "title": "Dependency updates (#15)",

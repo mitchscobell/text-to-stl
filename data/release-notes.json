@@ -1,5 +1,13 @@
 [
   {
+    "version": "3.23.0",
+    "date": "2026-12-13",
+    "title": "Security updates",
+    "changes": [
+      "Patched dev-only transitive minimatch, glob and css-what advisories in the lockfile."
+    ]
+  },
+  {
     "version": "3.22.0",
     "date": "2026-12-10",
     "title": "chore(deps): bump websocket-driver and webpack-dev-server (#16)",

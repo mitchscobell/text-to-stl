@@ -1,7 +1,7 @@
 [
   {
     "version": "3.23.0",
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "title": "Security updates",
     "changes": [
       "Patched dev-only transitive minimatch, glob and css-what advisories in the lockfile."

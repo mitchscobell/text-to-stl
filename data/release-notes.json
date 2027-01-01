@@ -1,5 +1,13 @@
 [
   {
+    "version": "3.24.0",
+    "date": "2026-12-30",
+    "title": "Security update: minimatch 11.0.31",
+    "changes": [
+      "chore(deps-dev): bump minimatch from 11.0.13 to 11.0.31."
+    ]
+  },
+  {
     "version": "3.23.0",
     "date": "2026-12-14",
     "title": "Security updates",
